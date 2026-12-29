@@ -1,0 +1,25 @@
+:root{color-scheme:light;--bg:#f6f0df;--tint:#ebe3c8;--ink:#2e3820;--mute:#5d6443;--green:#4d6628;--line:#d3c8a3;--soil:#7a5c3a;--water:#97a862;--warn:#9c4318}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Mukta,system-ui,sans-serif}
+nav{box-shadow:0 2px 0 var(--tint);position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 22px;padding:12px 5%}
+nav b{margin-right:auto;color:var(--green);font-size:1.2rem}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+section{padding:40px 5%;max-width:1100px;margin:auto;scroll-margin-top:60px}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.1;margin:0 0 12px;font-weight:800}
+h2{margin:0 0 16px;font-size:1.7rem}
+p{max-width:65ch}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;align-items:center}
+.pot{height:300px;position:relative;border:3px solid var(--soil);border-radius:8px 8px 48px 48px;overflow:hidden;background:var(--tint)}
+.water{position:absolute;bottom:0;left:0;right:0;background:var(--water);opacity:.55;transition:height 1s}
+.mark{position:absolute;left:0;right:0;border-top:2px dashed var(--soil);font-size:.85rem;padding-left:10px}
+.big{position:absolute;top:14px;width:100%;text-align:center;font-size:3.5rem;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.stat{background:var(--tint);border-radius:10px;padding:14px 18px}
+.stat span{color:var(--mute)}.stat strong{display:block;font-size:1.9rem}
+#alert{margin:16px 0;padding:12px 16px;border-left:5px solid var(--green);background:var(--tint)}
+#alert.bad{border-color:var(--warn);color:var(--warn);font-weight:600}
+.chart{position:relative;height:300px;margin-top:20px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+button{font:inherit;background:var(--green);color:var(--bg);border:0;border-radius:6px;padding:6px 16px;cursor:pointer}
+footer{text-align:center;padding:20px;color:var(--mute);border-top:1px solid var(--line)}

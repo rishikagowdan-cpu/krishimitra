@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="KrishiMitra smart agriculture BTech IDT project using ESP32, soil moisture monitoring and automatic irrigation.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KrishiMitra – Smart Agriculture System</title>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><b>KrishiMitra</b><a href="#home">Home</a><a href="#dash">Dashboard</a><a href="#history">History</a><a href="#tips">Tips</a><a href="#about">About</a></nav>
+
+<section id="home" class="hero">
+ <div>
+  <h1>Water your crop only when the soil asks for it</h1>
+  <p>KrishiMitra is a smart agriculture system that monitors soil moisture, temperature and humidity, waters plants automatically and shows everything on this website.</p>
+  <p id="source"></p>
+ </div>
+ <div class="pot" role="img" aria-label="Soil moisture level">
+  <div class="water" id="water"></div>
+  <div class="mark" style="bottom:45%">Pump stops above 45%</div>
+  <div class="mark" style="bottom:30%">Pump starts below 30%</div>
+  <div class="big" id="big">--</div>
+ </div>
+</section>
+
+<section id="dash">
+ <h2>Live sensor dashboard</h2>
+ <div id="alert" aria-live="polite">Loading readings…</div>
+ <div class="stats">
+  <div class="stat"><span>Soil moisture</span><strong id="m">--</strong></div>
+  <div class="stat"><span>Temperature</span><strong id="t">--</strong></div>
+  <div class="stat"><span>Humidity</span><strong id="h">--</strong></div>
+  <div class="stat"><span>Water pump</span><strong id="p">--</strong></div>
+  <div class="stat"><span>Automatic irrigation</span><strong id="a">--</strong></div>
+ </div>
+</section>
+
+<section id="history">
+ <h2>Historical readings</h2>
+ <div class="chart"><canvas id="chart"></canvas></div>
+ <h2 style="margin-top:28px">Watering notifications</h2>
+ <ul id="log"></ul>
+ <div class="scroll"><table><thead><tr><th>Time</th><th>Moisture</th><th>Temp</th><th>Humidity</th><th>Pump</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+
+<section id="tips">
+ <h2>Smart farming recommendations</h2>
+ <ul id="advice"></ul>
+</section>
+
+<section id="about">
+ <h2>About the project</h2>
+ <p>Delayed information about soil and weather conditions can waste water and harm crops. KrishiMitra is our BTech Innovation and Design Thinking (IDT) prototype that addresses this with an ESP32, a capacitive soil moisture sensor, a DHT11 sensor, a relay and a water pump.</p>
+ <p>Readings travel over Wi-Fi to ThingSpeak and then to this dashboard. Future enhancements include watering prediction, unusual-change detection and solar power.</p>
+</section>
+<footer>KrishiMitra – Smart Agriculture System, IDT project</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
